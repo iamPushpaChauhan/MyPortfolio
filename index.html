@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Pushpa Chauhan Portfolio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+  <link rel="stylesheet" href="css/animate.css">
+
+  <link rel="stylesheet" href="css/owl.carousel.min.css">
+  <link rel="stylesheet" href="css/owl.theme.default.min.css">
+  <link rel="stylesheet" href="css/magnific-popup.css">
+
+  <link rel="stylesheet" href="css/aos.css">
+
+  <link rel="stylesheet" href="css/ionicons.min.css">
+
+  <link rel="stylesheet" href="css/flaticon.css">
+  <link rel="stylesheet" href="css/icomoon.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /*======================================
+//--//-->   ABOUT
+======================================*/
+
+    .about-mf .box-shadow-full {
+      padding-top: 4rem;
+      padding-bottom: 4rem;
+    }
+
+    .about-mf .about-img {
+      margin-bottom: 2rem;
+    }
+
+    .about-mf .about-img img {
+      margin-left: 10px;
+    }
+
+    .skill-mf .progress {
+      /* background-color: #cde1f8; */
+      margin: 0.5rem 0 1.2rem;
+      border-radius: 0;
+      height: 0.7rem;
+    }
+
+    .skill-mf .progress .progress-bar {
+      height: 0.7rem;
+      background-color: #ffbd39;
+    }
+
+    /* Animation styles */
+    #typing-animation {
+      position: relative;
+      font-size: 30px;
+      font-weight: bold;
+      color: rgb(255, 255, 255);
+      overflow: hidden;
+      white-space: nowrap;
+      animation: typing 3s steps(20, end) infinite;
+    }
+
+    #typing-animation:before {
+      content: "";
+      /* position: absolute; */
+      top: 0;
+      left: 0;
+      width: 0;
+      height: 100%;
+      background-color: #ccc;
+      animation: typing-cursor 0.5s ease-in-out infinite;
+    }
+
+    @keyframes typing {
+      from {
+        width: 0;
+      }
+
+      to {
+        width: 100%;
+      }
+    }
+
+    @keyframes typing-cursor {
+      from {
+        width: 5px;
+      }
+
+      to {
+        width: 0;
+      }
+    }
+
+    /* project image zoom effect */
+
+    .zoom-effect {
+      overflow: hidden;
+      transition: transform 0.3s ease-out;
+    }
+
+    .zoom-effect:hover {
+      transform: scale(1.1);
+    }
+
+    @media screen and (orientation: portrait) {
+      body {
+        margin-left: 5%;
+        margin-right: 5%;
+      }
+
+      .order-md-last {
+        visibility: hidden;
+      }
+
+      .about-img img {
+        content: url("images/bg_3.png");
+      }
+    }
+  </style>
+
+</head>
+
+<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+
+  <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html" style="color: rgb(252, 183, 253);">Er.PUSHPA CHAUHAN</a>
+      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse"
+        data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="oi oi-menu"></span>
+        Menu
+      </button>
+
+      <div class="collapse navbar-collapse" id="ftco-nav">
+        <ul class="navbar-nav nav ml-auto">
+          <li class="nav-item">
+            <a href="#home-section" class="nav-link">
+              <span>Home</span></a>
+          </li>
+          <li class="nav-item">
+            <a href="#about-section" class="nav-link">
+              <span>About</span></a>
+          </li>
+          <li class="nav-item">
+            <a href="#resume-section" class="nav-link">
+              <span>Resume</span></a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact-section" class="nav-link">
+              <span>Contact</span></a>
+          </li>
+          <li class="nav-item">
+            <a href="#send-message" class="nav-link">
+              <span>Message me</span></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section id="home-section" class="hero">
+    <div class="home-slider  owl-carousel">
+      <div class="slider-item ">
+        <div class="overlay"></div>
+        <div class="container">
+          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end"
+            data-scrollax-parent="true">
+            <div class="one-third js-fullheight order-md-last img" style="background-image:url(images/bg_5.jpg);">
+
+              <div class="overlay"></div>
+            </div>
+            <div class="one-forth d-flex  align-items-center ftco-animate"
+              data-scrollax=" properties: { translateY: '70%' }">
+              <div class="text">
+                <span class="subheading">Hello!</span>
+                <h1 class="mb-4 mt-3">I'm
+                  <span>Pushpa Chauhan</span>
+                </h1>
+
+                <!-- Element to contain animated typing -->
+                <span id="typing-animation"></span>
+
+                <script>
+                  // Initialize the typing animation
+                  const typingAnimationElement = document.getElementById('typing-animation');
+
+                  // Create an array of typing text
+                  const typingTexts = ['Software Developer     ', 'Webside Devloper    ', 'Freelancer Artist     ', 'Video Editor    '];
+
+                  // Create a function to display the typing animation for a given text
+                  function playTypingAnimation(text) {
+                    // Loop through each character and add it to the element
+                    for (let i = 0; i < text.length; i++) {
+                      setTimeout(() => {
+                        typingAnimationElement.textContent += text[i];
+                      }, i * 100); // Decreased delay to speed up the typing animation
+                    }
+
+                    // Once the animation is complete, reset the text and start over
+                    setTimeout(() => {
+                      typingAnimationElement.textContent = '';
+                      playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
+                    }, text.length * 100); // Adjusted delay accordingly
+                  }
+
+                  // Start the typing animation loop
+                  playTypingAnimation(typingTexts[0]);
+                </script><br><br>
+                <!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
+                <!-- <br> -->
+                <p>
+                  <a href="https://github.com/iamPushpaChauhan" class="btn btn-primary py-3 px-4">My GitHub</a>
+                  <a href="https://www.linkedin.com/in/pushpa-chauhan-0973ba2b6?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                    class="btn btn-white btn-outline-white py-3 px-4">My Linkedin</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
+    <div class="container">
+      <div class="row">
+        <div class="row d-flex align-items-stretch">
+          <div class="col-md-6 col-lg-5 d-flex">
+            <div class="img-about img d-flex align-items-stretch">
+              <div class="overlay">
+                <div class="row">
+                  <div class="col-sm-6 col-md-5">
+                    <div class="about-img">
+                      <img src="images/bg_3.png" class="img-fluid rounded b-shadow-a" alt="">
+                    </div>
+                  </div>
+                  <div class="col-sm-6 col-md-7">
+                    <div class="about-info">
+                      <p>
+                        <span class="title-s">Name:
+                        </span>
+                        <span>PUSHPA CHAUHAN</span>
+                      </p>
+                      <p>
+                        <span class="title-s">Job Role:
+                        </span>
+                        <span>Frontend Developer</span>
+                      </p>
+                      <p>
+                        <!-- <span class="title-s">Experience: </span> <span>5 Years 3 Months</span></p> <p> -->
+                        <span class="title-s">Address:
+                        </span>
+                        <span>Birgunj-16, parsa, Nepal </span>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="skill-mf">
+                  <p class="title-s">Skills</p>
+                  <span>Java</span>
+                  <!-- <span class="pull-right">85%</span> -->
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" style="width: 99%" aria-valuenow="85" aria-valuemin="0"
+                      aria-valuemax="100"></div>
+                  </div>
+
+                  <span>SQL</span>
+                  <!-- <span class="pull-right">95%</span> -->
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" style="width: 99%;" aria-valuenow="95"
+                      aria-valuemin="0" aria-valuemax="100"></div>
+                  </div>
+
+                  <span>PYTHON</span>
+                  <!-- <span class="pull-right">85%</span> -->
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" style="width: 99%" aria-valuenow="85" aria-valuemin="0"
+                      aria-valuemax="100"></div>
+                  </div>
+
+                  <span>REACT</span>
+                  <!-- <span class="pull-right">99%</span> -->
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" style="width: 99%" aria-valuenow="90" aria-valuemin="0"
+                      aria-valuemax="100"></div>
+                  </div>
+
+                  <span>Javascript</span>
+                  <!-- <span class="pull-right">99%</span> -->
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" style="width: 99%" aria-valuenow="85" aria-valuemin="0"
+                      aria-valuemax="100"></div>
+                  </div>
+
+                  <span>C++</span>
+                  <!-- <span class="pull-right">99%</span> -->
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" style="width: 99%" aria-valuenow="80" aria-valuemin="0"
+                      aria-valuemax="100"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
+            <div class="row justify-content-start pb-3">
+              <div class="col-md-12 heading-section ftco-animate">
+
+                <h1 class="big">About</h1>
+                <h2 class="mb-4">About Me</h2>
+
+                <p>Hi, I’m Pushpa Chauhan, a passionate and motivated student pursuing my graduation in Computer Science
+                  (Class of 2026). I have a strong interest in web development, artificial intelligence, and chatbot
+                  applications, and I enjoy building real-world projects that combine creativity with technology.
+
+                  I have worked on several projects like Airtel SIM Service Chatbot, Burger Hub Website, To-Do List App,
+                  Weather App, and Real-Time Shuttle Tracking App, which helped me gain hands-on experience with
+                  technologies such as Python, Flask, NLP libraries (NLTK, spaCy, Hugging Face), HTML, CSS, JavaScript,
+                  and React.js.
+
+                  I am eager to learn new skills, take on challenging projects, and contribute my knowledge to
+                  innovative solutions. My goal is to grow as a full-stack developer and explore the fields of AI and
+                  Machine Learning to create impactful applications.</p>
+                <ul class="about-info mt-4 px-md-0 px-2">
+                  <li class="d-flex">
+                    <span>Profile:</span>
+                    <span>Frontend Developer</span>
+                  </li>
+                  <li class="d-flex">
+                    <span>Domain:</span>
+                    <span>Full Stack Developement</span>
+                  </li>
+                  <li class="d-flex">
+                    <span>Education:</span>
+                    <span>B.E - Computer Scince And Engineering</span>
+                  </li>
+                  <li class="d-flex">
+                    <span>Language:</span>
+                    <span>English, Hindi, Nepali</span>
+                  </li>
+                  <!-- <li class="d-flex"> <span>BI Tools:</span> <span>Microsoft Power BI, Looker &amp; Tableau</span></li> -->
+                  <li class="d-flex">
+                    <span>Other Skills:</span>
+                    <span>
+                      Observational Skills, Creativity, Knowledge of Art Fundamentals, Technical Proficiency,
+                      Communication Skills, Time Management, Adaptability, Attention to Detail</span>
+                  </li>
+                  <li class="d-flex">
+                    <span>Interest:</span>
+                    <span>Traveling, Travel, Teaching, Editing</span>
+                  </li>
+
+                </ul>
+              </div>
+            </div>
+
+            <div class="counter-wrap ftco-animate d-flex mt-md-3">
+              <div class="text">
+                <!-- <p class="mb-4"> <span class="number" data-number="30">0</span> <span>+</span> <span>&nbsp; Projects completed</span> </p> -->
+                <p>
+                  <a href="https://www.linkedin.com/in/md-safdar-ansari/" class="btn btn-primary py-3 px-3">LinkedIn</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ftco-section ftco-no-pb" id="resume-section">
+    <div class="container">
+      <div class="row justify-content-center pb-5">
+        <div class="col-md-10 heading-section text-center ftco-animate">
+          <h1 class="big big-2">Resume</h1>
+          <h2 class="mb-4">Resume</h2>
+          <p>I hold a B.E. in Computer Science Engineering. One of my strengths is watching movies, which I enjoy as it
+            helps me relax and gain new perspectives. In my free time, I love playing badminton, which keeps me active
+            and
+            fosters teamwork and discipline.
+            I am skilled in Frontend development, which includes Html, Css, Javasript, React.js, and Node.js. My
+            short-term goal
+            is to secure a job in the IT industry, where I can utilize my skills and contribute to meaningful projects.
+            In the long run, I aspire to start my own IT company, providing innovative technology solutions and help the
+            organizations..</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <h1 class="big-4"><b>Projects</b></h1>
+        <div class="underline"></div>
+      </div>
+      <br>
+
+      <div class="row">
+
+<div class="col-md-6">
+  <div class="resume-wrap ftco-animate">
+    <span class="date">JUNE 2025</span>
+    <h2>Airtel SIM Service Chatbot</h2>
+    <span class="position">AI-Powered Customer Support Chatbot</span>
+    <p class="mt-4">
+      <b>Airtel SIM Service Chatbot</b> is a smart, NLP-driven conversational assistant created to automate
+      customer support for <b>Airtel telecom services</b>. It addresses queries related to SIM activation,
+      recharge plans, validity checks, data balance, complaint tracking, and special offers. The chatbot was
+      built with <b>Python</b>, <b>Flask</b>, <b>Gradio</b>, and advanced <b>NLP libraries (NLTK, spaCy,
+      SentenceTransformers)</b> to deliver accurate, context-aware responses. Deployed on <b>Hugging Face Spaces</b>,
+      it provides a global, browser-based interface accessible without technical barriers.
+    </p>
+    <ul>
+      <li><b>Conversational Assistant:</b> Handles diverse Airtel service queries, ensuring 24x7 instant
+        response support without human intervention.</li>
+      <li><b>Natural Language Understanding (NLU):</b> Uses <b>tokenization, lemmatization, intent classification,
+        and entity recognition</b> via NLTK & spaCy for intelligent query processing.</li>
+      <li><b>Knowledge Base:</b> Trained on <b>100+ domain-specific Q&A pairs</b>, with the flexibility to
+        continuously learn and expand knowledge.</li>
+      <li><b>Semantic Search:</b> Integrated <b>SentenceTransformers</b> for semantic similarity matching,
+        enabling the chatbot to handle varied query phrasing and synonyms.</li>
+      <li><b>Sentiment Awareness:</b> Analyzes user sentiment (e.g., frustrated vs. neutral) to adjust tone
+        and provide empathetic responses.</li>
+      <li><b>User Interface:</b> Built with <b>Gradio</b> for a modern, clean browser-based UI and a
+        <b>Flask</b> web version for HTML/CSS/JS integration resembling professional Airtel service portals.</li>
+      <li><b>Deployment:</b> Hosted on <b>Hugging Face Spaces</b> for public access, demonstrating cloud deployment
+        skills and project scalability.</li>
+      <li><b>Tech Stack:</b> Python, Flask, Gradio, NLTK, spaCy, SentenceTransformers, Hugging Face Spaces.</li>
+      <li><b>Scalability & Future Scope:</b> 
+        <ul>
+          <li>Integration with <b>Airtel recharge/payment APIs</b> for live service transactions.</li>
+       
+        </ul>
+      </li><br>
+      <li><b>Live Visit:</b> <a href="https://huggingface.co/spaces/PushpaChauhan/AirtelTalk"
+          target="_blank" rel="noopener noreferrer">AirtelTalk</a></li>
+    </ul>
+  </div>
+</div>
+
+
+        <div class="col-md-6">
+          <div class="resume-wrap ftco-animate">
+            <span class="date">2025</span>
+            <h2>College Shuttles Tracking App </h2>
+            <span class="position">Real-Time Vehicle Tracking System for Campus Commute</span>
+            <p class="mt-4">
+              <b>X-Link</b> is a real-time shuttle tracking web application developed to improve transportation
+              efficiency and safety across the college campus. Designed for students, faculty, and administrative staff,
+              the app provides accurate shuttle locations, estimated arrival times, and live route visualizations. Built
+              with a responsive interface and powered by GPS data, X-Link enhances daily commuting within the college
+              premises.
+            </p>
+            <ul>
+              <li><b>Live Location Tracking:</b> Utilizes GPS data to fetch and display real-time shuttle positions on
+                an interactive map using tools like Leaflet or Google Maps API.</li>
+              <li><b>Estimated Arrival Time (ETA):</b> Dynamic ETA updates based on vehicle speed and traffic conditions
+                to help users plan their commute.</li>
+              <li><b>Multi-Role System:</b> Designed with separate interfaces for Students, Admins, and Drivers,
+                ensuring tailored access and functionality.</li>
+              <li><b>Admin Dashboard:</b> Admins can manage shuttle routes, track vehicle status, edit schedules, and
+                send out notifications for delays or maintenance.</li>
+
+              <li><b>Notifications:</b> Push alerts for shuttle arrivals, delays, or route changes via in-app messages
+                or SMS/email integration (optional).</li>
+              <li><b>Responsive UI:</b> Built with mobile-first design principles using HTML5, CSS3, Bootstrap, and
+                JavaScript (React/Vanilla JS), ensuring cross-device usability.</li>
+              <li><b>Tech Stack:</b> MERN Stack (MongoDB, Express.js, React.js, Node.js), Map APIs, and optional
+                Firebase/Socket.IO for real-time updates.</li>
+              <li><b>Security & Auth:</b> Includes JWT-based authentication and role-based access control to protect
+                user and admin operations.</li>
+              <li><b>Deployment:</b> Can be hosted on platforms like Netlify (Frontend) and Render/Heroku (Backend),
+                with MongoDB Atlas as cloud DB.</li>
+              <li><b>Impact:</b> Minimizes wait times, reduces congestion at pick-up points, and improves shuttle
+                utilization across campus.</li>
+              <li><b>GitHub:</b> <a href="https://github.com/iamSafdarAnsari/Xlink" target="_blank"
+                  rel="noopener noreferrer">X-Link Repository</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="resume-wrap ftco-animate">
+            <span class="date">2024-Present</span>
+            <h2>E-Learning Platform</h2>
+            <span class="position">
+              All-in-One Platform for Learning and Course Management
+            </span>
+
+            <p class="mt-4">
+              The E-Learning Platform empowers educational institutions to effectively manage student
+              enrollment, deliver engaging course materials, and support comprehensive learning experiences.
+              It utilizes MongoDB Atlas for scalable cloud storage, Cloudinary for secure image uploads,
+              and Node.js with Express for building RESTful APIs. The React.js frontend ensures smooth
+              form handling and real-time updates through Formik and Axios.
+            </p>
+
+            <ul>
+              <li><b>User Roles:</b> Efficient for login and enrollment Courses.</li>
+              <li><b>Courses in cart:</b> Add courses for the next time For learning and Preparing. </li>
+              <li><b>Assessment:</b> Integrated tools for quizzes, tests, grading, and personalized feedback.</li>
+              <li><b>Certification:</b>Free courses certificate provided.</li>
+              <li><b>Technology Stack:</b> React.js, Node.js, MongoDB Atlas, Cloudinary, JWT Authentication, Formik, and
+                Axios.</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div class="col-md-6">
+          <div class="resume-wrap ftco-animate">
+            <span class="date">2024</span>
+            <h2>E-Commerce Web Application</h2>
+            <span class="position">Comprehensive E-Commerce Web Application for Seamless Online Shopping</span>
+            <p class="mt-4">The E-Commerce Web Application provides a seamless platform for online shopping, handling
+              user authentication, product management, and secure payments. Featuring a responsive design, integrated
+              payment gateways, and a recommendation system, it ensures a smooth and efficient experience for both
+              customers and administrators.
+            <ul>
+              <li><b>User Authentication:</b>Secure login and profile management.</li>
+              <li><b>Product Management:</b>Catalog with sorting and filtering options.</li>
+              <li><b>Shopping Cart & Checkout:</b>Streamlined cart and secure payments.</li>
+              <li><b>Order Management:</b>Real-time tracking and admin panel for inventory.</li>
+              <li><b>Payment Gateway Integration:</b>Secure transactions via Stripe, PayPal, etc.</li>
+
+            </ul>
+            </p>
+          </div>
+          <div class="counter-wrap ftco-animate d-flex mt-md-3">
+            <div class="text">
+
+              <p class="mb-4"> <span class="number" data-number="32">0</span> <span>+</span> <span>&nbsp;
+                  Projects
+                  completed</span> </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <br>
+      <br>
+
+      <div class="row">
+        <h1 class="big-4">Education</h1>
+        <div class="underline"></div>
+      </div>
+      <br>
+
+      <div class="row">
+        <div class="col-md-6">
+          <div class="resume-wrap ftco-animate">
+            <span class="date">2022-2026</span>
+            <h2>Bachelor of Computer Science</h2>
+            <span class="position">Excel Engineering College</span>
+            <p class="mt-4">Grade: CGPA - 8.2</p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="resume-wrap ftco-animate">
+            <span class="date">2018-2020</span>
+            <h2>Higher Secondary School</h2>
+            <span class="position">Himalayan Secondary School (NEB)</span>
+            <p class="mt-4">Grade: First class distinction.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row justify-content-center mt-5">
+        <div class="col-md-6 text-center ftco-animate">
+          <p>
+            <!-- Here put the out CV -->
+            <a href="images\Resume_Pushpa Chauhan.pdf" class="btn btn-primary py-4 px-5" target="_blank"
+              download="CV_Pushpa.pdf">Download CV</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
+    <div class="hid" style="visibility:hidden">
+      <div class="container">
+        <div class="row d-md-flex align-items-center">
+          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="7">0</strong>
+                <span>Achievements</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="50">0</strong>
+                <span>Artworks</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
+      <!-- <div class="container"> -->
+      <div class="row justify-content-center">
+        <div class="col-md-7 ftco-animate text-center">
+          <h2>Here's my<span>
+              <button id="gitbtn" class="btn btn-primary py-3 px-5" onclick="gitClick()">GitHub<button>
+            </span>
+          </h2>
+          <div class="heading">
+            <h4>
+              I love to code &amp; create awesome artworks.
+            </h4>
+            <br>
+          </div>
+        </div>
+      </div>
+      <!-- </div> -->
+    </div>
+  </section>
+
+  <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
+    <div class="container">
+      <div class="row justify-content-center mb-5 pb-3">
+        <div class="col-md-7 heading-section text-center ftco-animate">
+          <h1 class="big big-2">Contact</h1>
+          <h2 class="mb-4">Contact Me</h2>
+          <p>Below are the details to reach out to me!</p>
+        </div>
+      </div>
+
+      <div class="row d-flex contact-info mb-5">
+        <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          <div class="align-self-stretch box p-4 text-center">
+            <div class="icon d-flex align-items-center justify-content-center">
+              <span class="icon-map-signs"></span>
+            </div>
+            <h3 class="mb-4">Address</h3>
+            <p>Birgunj,Nepal</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          <div class="align-self-stretch box p-4 text-center">
+            <div class="icon d-flex align-items-center justify-content-center">
+              <span class="icon-phone2"></span>
+            </div>
+            <h3 class="mb-4">Contact Number</h3>
+            <p>
+              <a href="tel://7250704162">+91 878-926-5450</a>
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          <div class="align-self-stretch box p-4 text-center">
+            <div class="icon d-flex align-items-center justify-content-center">
+              <span class="icon-paper-plane"></span>
+            </div>
+            <h3 class="mb-4">Email Address</h3>
+            <p>
+              <a href="mailto:cpushpa019@gmail.com">cpushpa019@gmail.com</a>
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          <div class="align-self-stretch box p-4 text-center">
+            <div class="icon d-flex align-items-center justify-content-center">
+              <span class="icon-globe"></span>
+            </div>
+            <h3 class="mb-4">Download Resume</h3>
+            <p>
+              <!-- put the prosnol remume link here # -->
+              <a href="images\Resume_Pushpa Chauhan.pdf">resumelink</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="container">
+          <br>
+          <br>
+          <div class="row justify-content-center">
+            <div class="col-md-7 ftco-animate text-center">
+              <h2>Have a<span>
+                  Question?
+                </span>
+              </h2>
+              <div class="que" id="send-message">
+                <form action="https://api.web3forms.com/submit" method="POST">
+                  <input type="hidden" name="access_key" value="f149be89-cb96-4c53-a7f6-8999c71ed664">
+                  <div class="row gy-4 gy-xl-5 p-4 p-xl-5">
+                    <div class="col-12">
+                      <label for="fullname" class="form-label">Full Name
+                        <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" id="fullname" name="fullname" value=""
+                        required="required">
+                    </div>
+                    <div class="col-12 col-md-6">
+                      <label for="email" class="form-label">Email
+                        <span class="text-danger">*</span></label>
+                      <div class="input-group">
+                        <span class="input-group-text">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-envelope" viewbox="0 0 16 16">
+                            <path
+                              d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4Zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2Zm13 2.383-4.708 2.825L15 11.105V5.383Zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741ZM1 11.105l4.708-2.897L1 5.383v5.722Z" />
+                          </svg>
+                        </span>
+                        <input type="email" class="form-control" id="email" name="email" value="" required="required">
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                      <label for="phone" class="form-label">Phone Number</label>
+                      <div class="input-group">
+                        <span class="input-group-text">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-telephone" viewbox="0 0 16 16">
+                            <path
+                              d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z" />
+                          </svg>
+                        </span>
+                        <input type="tel" class="form-control" id="phone" name="phone" value="">
+                      </div>
+                    </div><br>
+                    <div class="col-12">
+                      <label for="subject" class="form-label">Subject
+                        <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" id="subject" name="subject" value="" required="required">
+                    </div>
+                    <div class="col-12">
+                      <label for="message" class="form-label">Message
+                        <span class="text-danger">*</span></label>
+                      <textarea class="form-control" id="message" name="message" rows="3"
+                        required="required"></textarea>
+                    </div>
+                    <div class="col-12">
+                      <div class="d-grid"><br>
+                        <button class="btn btn-primary btn-lg" type="submit">Send Message</button>
+                      </div>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+          <br>
+          <ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
+            <li class="ftco-animate normal-txt">Find me on
+            </li>
+            <li class="ftco-animate">
+              <a
+                href="https://www.linkedin.com/in/pushpa-chauhan-0973ba2b6?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+                <span class="icon-linkedin"></span></a>
+            </li>
+
+            <li class="ftco-animate">
+              <a href="https://www.facebook.com/profile.php?id=61553074793112">
+                <span class="icon-facebook">
+                </span>
+              </a>
+            </li>
+            <li class="ftco-animate">
+              <a href="https://www.instagram.com/invites/contact/?igsh=hkaxtgkjbiwm&utm_content=qpd2j1n /">
+                <span class="icon-instagram"></span></a>
+            </li>
+          </ul>
+          <br>
+        </div>
+      </div>
+  </section>
+
+  <footer class="ftco-footer ftco-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12 text-center">
+
+          <p style="display: none;">
+            Copyright &copy;
+            <script>
+              document.write(new Date().getFullYear());
+            </script>
+            All rights reserved | This template is made with
+            <i class="icon-heart color-danger" aria-hidden="true"></i>
+            by
+            <a href="https://colorlib.com" target="_blank">Colorlib</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- loader -->
+  <div id="ftco-loader" class="show fullscreen">
+    <svg class="circular" width="48px" height="48px">
+      <circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee" />
+      <circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10"
+        stroke="#F96D00" />
+    </svg>
+  </div>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+
+  <script src="js/main.js"></script>
+  <script>
+    function gitClick() {
+      window.location.href = 'https://github.com/iamPushpaChauhan';
+    }
+  </script>
+
+</body>
+
+</html>
